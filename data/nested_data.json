@@ -1,0 +1,27 @@
+[
+  {
+    "user_id": 101,
+    "username": "jdoe",
+    "profile": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "age": 32
+    },
+    "orders": [
+      {"order_id": "A001", "total": 150.00},
+      {"order_id": "A002", "total": 89.50}
+    ]
+  },
+  {
+    "user_id": 102,
+    "username": "msmith",
+    "profile": {
+      "first_name": "Mary",
+      "last_name": "Smith",
+      "age": 28
+    },
+    "orders": [
+      {"order_id": "B001", "total": 220.00}
+    ]
+  }
+]

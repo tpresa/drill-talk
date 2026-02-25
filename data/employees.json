@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Alice Johnson", "department": "Engineering", "salary": 95000, "skills": ["Java", "Python", "SQL"]},
+  {"id": 2, "name": "Bob Smith", "department": "Marketing", "salary": 72000, "skills": ["SEO", "Analytics"]},
+  {"id": 3, "name": "Carol White", "department": "Engineering", "salary": 110000, "skills": ["Go", "Kubernetes", "AWS"]},
+  {"id": 4, "name": "David Brown", "department": "Sales", "salary": 68000, "skills": ["CRM", "Negotiation"]},
+  {"id": 5, "name": "Eve Davis", "department": "Engineering", "salary": 105000, "skills": ["Python", "ML", "TensorFlow"]}
+]

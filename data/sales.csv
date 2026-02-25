@@ -1,0 +1,7 @@
+order_id,customer,product,quantity,price,order_date
+1001,Acme Corp,Widget A,50,29.99,2024-01-15
+1002,Tech Inc,Widget B,25,49.99,2024-01-16
+1003,Acme Corp,Widget C,100,19.99,2024-01-17
+1004,Global Ltd,Widget A,75,29.99,2024-01-18
+1005,Tech Inc,Widget A,30,29.99,2024-01-19
+1006,Global Ltd,Widget B,60,49.99,2024-01-20
